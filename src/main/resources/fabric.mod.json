@@ -3,18 +3,15 @@
   "id": "hideenchantsbyname",
   "version": "${version}",
   "name": "HideEnchantsByName",
-  "description": "For Alcest_M",
-  "authors": [],
+  "description": "§6§lHide Enchants By Name§r\n\n§eКоманды:\n§a/hide-glint hide <имя> [предмет]§r - скрыть глянец у всех предметов с указанным именем или только у конкретного предмета.\n§a/hide-glint show <имя> [предмет]§r - вернуть глянец.\n§a/hide-glint list§r - показать список правил.\n\n§eПримеры:\n§7/hide-glint hide \"Мой Меч\"§r - скрыть у всех мечей с таким именем.\n§7/hide-glint hide \"Мой Меч\" minecraft:diamond_sword§r - скрыть только у алмазного меча с таким именем.\n§7/hide-glint show \"Мой Меч\"§r - вернуть глянец.",
+  "authors": ["Padej_"],
   "contact": {},
   "license": "All-Rights-Reserved",
   "icon": "assets/hideenchantsbyname/icon.png",
   "environment": "client",
   "entrypoints": {
     "client": [
-      "me.padej_.hideenchantsbyname.client.HideenchantsbynameClient"
-    ],
-    "main": [
-      "me.padej_.hideenchantsbyname.Hideenchantsbyname"
+      "me.padej_.hideenchantsbyname.HideEnchantsByName"
     ]
   },
   "mixins": [

@@ -4,6 +4,7 @@
   "package": "me.padej_.hideenchantsbyname.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "ItemStackMixin"
   ],
   "client": [
   ],
