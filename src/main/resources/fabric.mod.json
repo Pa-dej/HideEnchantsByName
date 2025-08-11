@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "hideenchantsbyname",
+  "version": "${version}",
+  "name": "HideEnchantsByName",
+  "description": "For Alcest_M",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/hideenchantsbyname/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "me.padej_.hideenchantsbyname.client.HideenchantsbynameClient"
+    ],
+    "main": [
+      "me.padej_.hideenchantsbyname.Hideenchantsbyname"
+    ]
+  },
+  "mixins": [
+    "hideenchantsbyname.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
